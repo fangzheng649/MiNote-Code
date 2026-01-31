@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:elevation="8dp"
+    android:padding="16dp">
+    
+    <!-- 标题栏 -->
+    <RelativeLayout
+        android:id="@+id/panel_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_alignParentTop="true"
+        android:background="@android:color/transparent"
+        android:orientation="horizontal">
+        
+        <!-- 标题文本框 -->
+        <EditText
+            android:id="@+id/note_title_edit"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toLeftOf="@+id/panel_controls"
+            android:background="@android:color/transparent"
+            android:hint="输入标题"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:singleLine="true" />
+        
+        <!-- 控制按钮 -->
+            <LinearLayout
+                android:id="@+id/panel_controls"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentRight="true"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                
+                <!-- 保存按钮 -->
+                <ImageButton
+                    android:id="@+id/save_button"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_menu_save"
+                    android:background="@android:color/transparent"
+                    android:tint="@android:color/black"
+                    android:padding="4dp"
+                    android:layout_marginRight="8dp" />
+                
+                <!-- 缩小按钮 -->
+                <ImageButton
+                    android:id="@+id/minimize_button"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_menu_revert"
+                    android:background="@android:color/transparent"
+                    android:tint="@android:color/black"
+                    android:padding="4dp"
+                    android:layout_marginRight="8dp" />
+                
+                <!-- 关闭按钮 -->
+                <ImageButton
+                    android:id="@+id/close_button"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_close"
+                    android:background="@android:color/transparent"
+                    android:tint="@android:color/black"
+                    android:padding="4dp" />
+            </LinearLayout>
+    </RelativeLayout>
+    
+    <!-- 内容编辑区域 -->
+    <EditText
+        android:id="@+id/note_content_edit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/panel_title_bar"
+        android:layout_above="@+id/panel_footer"
+        android:background="@android:color/transparent"
+        android:hint="输入内容"
+        android:textSize="16sp"
+        android:gravity="top"
+        android:scrollbars="vertical"
+        android:inputType="textMultiLine|textNoSuggestions" />
+    
+    <!-- 底部状态栏 -->
+    <RelativeLayout
+        android:id="@+id/panel_footer"
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:layout_alignParentBottom="true"
+        android:background="@android:color/transparent">
+        
+        <!-- 保存状态 -->
+        <TextView
+            android:id="@+id/save_status"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:text="已保存"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"
+            android:gravity="center" />
+    </RelativeLayout>
+    
+</RelativeLayout>

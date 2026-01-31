@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Copyright (c) 2010-2011, The MiCode Open Source Community (www.micode.net)
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item
+        android:id="@+id/menu_new_note"
+        android:icon="@drawable/ic_menu_add"
+        android:title="@string/notelist_menu_new"/>
+
+    <item
+        android:id="@+id/menu_delete"
+        android:icon="@drawable/ic_menu_delete"
+        android:title="@string/menu_delete"/>
+
+    <item
+        android:id="@+id/menu_pin"
+        android:icon="@drawable/ic_menu_pin"
+        android:title="@string/menu_pin" />
+
+    <item
+        android:id="@+id/menu_unpin"
+        android:icon="@drawable/ic_menu_pin"
+        android:title="@string/menu_unpin" />
+
+    <item
+        android:id="@+id/menu_move"
+        android:icon="@drawable/folder_white"
+        android:title="@string/menu_move" />
+
+    <item
+        android:id="@+id/menu_insert_image"
+        android:icon="@drawable/ic_menu_image"
+        android:title="@string/menu_insert_image" />
+
+    <item
+        android:id="@+id/menu_font_size"
+        android:icon="@android:drawable/ic_menu_zoom"
+        android:title="@string/menu_font_size"
+        android:visible="true"/>
+
+    <item
+        android:id="@+id/menu_list_mode"
+        android:icon="@drawable/checkbox_checked"
+        android:title="@string/menu_list_mode"
+        android:visible="true"/>
+
+    <item
+        android:id="@+id/menu_share"
+        android:title="@string/menu_share"
+        android:visible="false"/>
+
+    <item
+        android:id="@+id/menu_alert"
+        android:icon="@drawable/ic_menu_bell"
+        android:title="@string/menu_remind"
+        android:showAsAction="always"
+        android:visible="false"/>
+
+    <item
+        android:id="@+id/menu_unlock"
+        android:icon="@drawable/ic_menu_lock"
+        android:title="@string/menu_unlock"
+        android:showAsAction="ifRoom"
+        android:visible="false"/>
+
+    <item
+        android:id="@+id/menu_lock"
+        android:icon="@drawable/ic_menu_lock"
+        android:title="@string/menu_lock"
+        android:showAsAction="ifRoom"
+        android:visible="false"/>
+</menu>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_bg_color">
+
+    <!-- Content Container (Top Bar + List) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Top Bar -->
+        <LinearLayout
+            android:id="@+id/normal_top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingTop="32dp"
+            android:paddingBottom="12dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@color/primary_bg_color"
+            android:visibility="visible">
+
+            <TextView
+                android:id="@+id/tv_title_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:singleLine="true"
+                android:textColor="@color/primary_text_color"
+                android:textSize="20sp"
+                android:layout_marginEnd="8dp" />
+
+            <!-- Search Bar -->
+            <net.micode.notes.ui.SearchBar
+                android:id="@+id/global_search_bar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:visibility="gone" />
+
+            <!-- Spacer to push content to right -->
+            <View
+                android:id="@+id/spacer_right"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+
+            <!-- Search Icon -->
+            <ImageView
+                android:id="@+id/btn_search_list"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_search"
+                android:contentDescription="Search"
+                android:layout_marginEnd="16dp"
+                android:clickable="true"
+                android:background="?android:attr/selectableItemBackgroundBorderless" />
+
+            <!-- Add Note Button (Plus Sign) -->
+            <TextView
+                android:id="@+id/btn_new_note"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+"
+                android:textColor="@color/primary_text_color"
+                android:textSize="32sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                android:clickable="true"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="4dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless" />
+            
+            <!-- Menu Icon -->
+            <ImageView
+                android:id="@+id/btn_menu_list"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_more_vert" 
+                android:contentDescription="Menu"
+                android:clickable="true"
+                android:background="?android:attr/selectableItemBackgroundBorderless" />
+            
+        </LinearLayout>
+
+        <!-- Selection Top Panel -->
+        <include
+            android:id="@+id/selection_top_panel"
+            layout="@layout/note_list_selection_top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+        <!-- Notes List -->
+        <ListView
+            android:id="@+id/notes_list"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:cacheColorHint="@null"
+            android:listSelector="@android:color/transparent"
+            android:divider="@drawable/list_divider"
+            android:dividerHeight="1px"
+            android:fadingEdge="none" />
+            
+    </LinearLayout>
+
+    <!-- Selection Bottom Panel -->
+    <include
+        android:id="@+id/selection_bottom_panel"
+        layout="@layout/note_list_selection_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="20dp"
+        android:visibility="gone" />
+
+</FrameLayout>

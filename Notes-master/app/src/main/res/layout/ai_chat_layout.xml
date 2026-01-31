@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Chat List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/chat_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+    <!-- Quick Prompts Area -->
+    <HorizontalScrollView
+        android:id="@+id/quick_prompts_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:background="#FAFAFA">
+
+        <LinearLayout
+            android:id="@+id/quick_prompts_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp">
+            
+            <!-- RAG Toggle Switch -->
+            <CheckBox
+                android:id="@+id/rag_toggle_switch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_quick_prompt_toggle"
+                android:button="@null"
+                android:drawableRight="@android:drawable/ic_menu_search"
+                android:drawablePadding="4dp"
+                android:paddingLeft="12dp" android:paddingTop="6dp" android:paddingRight="12dp" android:paddingBottom="6dp"
+                android:text="基于便签回答"
+                android:layout_marginRight="8dp"
+                android:textColor="@color/selector_quick_prompt_text" />
+
+            <!-- Prompts will be added dynamically or hardcoded here -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_quick_prompt"
+                android:paddingLeft="12dp" android:paddingTop="6dp" android:paddingRight="12dp" android:paddingBottom="6dp"
+                android:text="总结一下"
+                android:tag="总结一下"
+                android:layout_marginRight="8dp"
+                android:textColor="#333333" />
+                
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_quick_prompt"
+                android:paddingLeft="12dp" android:paddingTop="6dp" android:paddingRight="12dp" android:paddingBottom="6dp"
+                android:text="润色文字"
+                android:tag="润色文字"
+                android:layout_marginRight="8dp"
+                android:textColor="#333333" />
+                
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_quick_prompt"
+                android:paddingLeft="12dp" android:paddingTop="6dp" android:paddingRight="12dp" android:paddingBottom="6dp"
+                android:text="提取待办"
+                android:tag="提取待办"
+                android:layout_marginRight="8dp"
+                android:textColor="#333333" />
+
+             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_quick_prompt"
+                android:paddingLeft="12dp" android:paddingTop="6dp" android:paddingRight="12dp" android:paddingBottom="6dp"
+                android:text="翻译成英文"
+                android:tag="翻译成英文"
+                android:layout_marginRight="8dp"
+                android:textColor="#333333" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Bottom Input Area -->
+    <LinearLayout
+        android:id="@+id/chat_input_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom"
+        android:padding="8dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <EditText
+            android:id="@+id/chat_input_edit_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Ask AI something..."
+            android:padding="12dp"
+            android:background="@drawable/bg_input_field"
+            android:minHeight="48dp"
+            android:maxLines="4"
+            android:textColor="#000000"
+            android:textColorHint="#999999" />
+
+        <ImageButton
+            android:id="@+id/chat_send_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginLeft="8dp"
+            android:background="@drawable/btn_circle_blue"
+            android:src="@drawable/ic_send_arrow"
+            android:scaleType="centerInside"
+            android:padding="12dp"
+            android:elevation="2dp" />
+    </LinearLayout>
+</LinearLayout>

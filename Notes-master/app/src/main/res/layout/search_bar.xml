@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 搜索栏布局文件 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:elevation="4dp"
+    android:gravity="center_vertical">
+
+    <!-- 搜索输入框 -->
+    <EditText
+        android:id="@+id/search_edit_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@null"
+        android:hint="搜索便签..."
+        android:textSize="16sp"
+        android:singleLine="true"
+        android:imeOptions="actionSearch"
+        android:inputType="text"
+        android:paddingVertical="8dp" />
+
+    <!-- 清除按钮 -->
+    <ImageButton
+        android:id="@+id/search_clear_button"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_clear"
+        android:tint="@android:color/darker_gray"
+        android:background="@null"
+        android:padding="4dp"
+        android:visibility="gone"
+        android:layout_marginEnd="4dp" />
+
+    <!-- 关闭按钮 -->
+    <ImageButton
+        android:id="@+id/search_close_button"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_menu_back"
+        android:tint="@android:color/darker_gray"
+        android:background="@null"
+        android:padding="4dp" />
+
+    <!-- 下一处按钮 -->
+    <ImageButton
+        android:id="@+id/search_next_button"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_search"
+        android:tint="@android:color/darker_gray"
+        android:background="@null"
+        android:padding="4dp"
+        android:visibility="gone" />
+
+</LinearLayout>
